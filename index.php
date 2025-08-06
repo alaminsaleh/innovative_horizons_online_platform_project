@@ -32,12 +32,38 @@
         <a href="./courses.php" class="hero-btn">View Courses</a>
     </div>
 </div>
+<!-- Add this inside your <head> or in a <style> block -->
+<style>
+  .slide-up {
+    transform: translateY(150px);
+    opacity: 0;
+    animation: slideUp 1s ease-out forwards;
+  }
+
+  .slide-up:nth-child(1) {
+    animation-delay: 0.2s;
+  }
+
+  .slide-up:nth-child(2) {
+    animation-delay: 0.4s;
+  }
+
+  @keyframes slideUp {
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+</style>
 
 <!-- COURSES SECTION -->
+ <div>
+  <h1 style="text-align:center">Our Trainers</h1>
+ </div>
 <div id="trainers" style="display: flex; justify-content: center; gap: 60px; flex-wrap: wrap; padding: 40px 20px;">
 
   <!-- Trainer 1 -->
-  <div style="background: #f8f9fa; padding: 20px; border-radius: 10px; width: 280px; box-shadow: 0 6px 15px rgba(0,0,0,0.1); text-align: center;">
+  <div class="slide-up" style="background: #f8f9fa; padding: 20px; border-radius: 10px; width: 280px; box-shadow: 0 6px 15px rgba(0,0,0,0.1); text-align: center;">
     <img src="./noorprofile1.png" alt="Trainer 1" 
          style="width: 100px; height: 100px; border-radius: 50%; object-fit: cover; margin-bottom: 15px;">
     <h3 style="margin-bottom: 8px;">Abul Hannan Noor</h3>
@@ -51,7 +77,7 @@
   </div>
 
   <!-- Trainer 2 -->
-  <div style="background: #f8f9fa; padding: 20px; border-radius: 10px; width: 280px; box-shadow: 0 6px 15px rgba(0,0,0,0.1); text-align: center;">
+  <div class="slide-up" style="background: #f8f9fa; padding: 20px; border-radius: 10px; width: 280px; box-shadow: 0 6px 15px rgba(0,0,0,0.1); text-align: center;">
     <img src="./trainer2.jpg" alt="Trainer 2" 
          style="width: 100px; height: 100px; border-radius: 50%; object-fit: cover; margin-bottom: 15px;">
     <h3 style="margin-bottom: 8px;">Abu Saleh Al Amin</h3>
